@@ -1,2 +1,3 @@
 mountpoints:
-  /: https://content.da.live/cshing/aem-testing/
+  /: https://author.aem-testing.com/bin/franklin.delivery/cshing/aem-testing/main
+
